@@ -72,6 +72,8 @@ REQUIRED = [
 
 
 def compose() -> str:
+    # Six blocks, one per line: a creator can copy any single block
+    # (e.g. only the SOUND line) into their own pipeline unchanged.
     return "\n".join(BLOCKS)
 
 
